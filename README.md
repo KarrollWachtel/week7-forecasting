@@ -1,4 +1,5 @@
 # Week 7: Daily Order Forecasting
+#Karroll Wachtel
 
 This program generates the seeded 365-day order-volume series, plots the full
 year and its first 30 days, and compares simple baselines with two regression
